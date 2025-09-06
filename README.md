@@ -11,6 +11,8 @@
 
 CrossBorderIQ is a cutting-edge multimodal cargo route optimization platform that transforms how businesses manage their global logistics operations. By combining advanced AI algorithms with real-world logistics expertise, it delivers the most efficient, compliant, and cost-effective shipping solutions across land, sea, and air transportation modes.
 
+[![Demo Video](https://img.shields.io/badge/Watch-Demo%20Video-blue?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1bKageJiTnxCERG8K9OC-AU5CbZWMNMXz/view?usp=sharing)
+
 ### 🎯 Key Benefits
 - **Reduce shipping costs by up to 30%**
 - **Eliminate compliance violations**
@@ -259,19 +261,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **IATA** for airport and airline data
 - **UN Comtrade** for international trade statistics
 
-## 📞 Support
-
-- **Documentation**: [Wiki](https://github.com/yourusername/CrossBorderIQ/wiki)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/CrossBorderIQ/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/CrossBorderIQ/discussions)
-- **Email**: support@crossborderiq.com
-
-## 🌟 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/CrossBorderIQ&type=Date)](https://star-history.com/#yourusername/CrossBorderIQ&Date)
-
 ---
 
 **Made with ❤️ for the global logistics community**
 
 *Transforming supply chains, one route at a time.*
+
